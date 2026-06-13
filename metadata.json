@@ -1,0 +1,8 @@
+{
+  "name": "WorldExplorer",
+  "description": "Dunyo davlatlari haqida ma'lumotlar platformasi — qidiruv, filtrlash, saralash, batafsil ma'lumotlar va sevimli davlatlar ro'yxati.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
